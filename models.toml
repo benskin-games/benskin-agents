@@ -1,0 +1,7 @@
+# Which model serves which tier. Roles name a tier, never a model.
+
+[tiers.frontier]
+claude = "claude-opus-5-6"
+
+[tiers.standard]
+claude = "claude-sonnet-5-6"
