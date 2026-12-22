@@ -12,7 +12,7 @@ This repository follows AA-SSDLC. Run `just setup` to install the skills, then l
 
 Rules of this repository that override the skills:
 
-1. No generated file enters git: no lock file, report or installed skill, even where
+1. No build output enters git: no lock file, report or installed skill, even where
    `aa-ssdlc` says to commit it.
 2. A role stays under 200 words. An agent reads it on every turn.
 3. A new role updates `docs/reference/roles.md` in the same pull request.
