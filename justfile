@@ -1,6 +1,6 @@
 # Run `mise install` once, then `just setup`.
 
-skills := "https://github.com/benskin-games/skills/archive/fbd187867075fdb865e050f600e32f40a01f4a37.tar.gz"
+skills := "https://github.com/benskin-games/skills/archive/f7628c60bb46b7fc2e5a5d2c2513499db28bd5f1.tar.gz"
 
 default:
     @just --list
